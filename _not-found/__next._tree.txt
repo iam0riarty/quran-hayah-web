@@ -1,4 +1,4 @@
-:HL["/quran-hayah-web/_next/static/chunks/1_xxllrxg30d8.css","style"]
+:HL["/quran-hayah-web/_next/static/chunks/0yotkcvaz3511.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"F8-BsYurP8kIYG9hj-Cx6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1_0mpHDWxuoxWrAqctevK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
