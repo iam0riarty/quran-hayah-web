@@ -1,4 +1,4 @@
-:HL["/quran-hayah-web/_next/static/chunks/3o6nnk1-bgq3m.css","style"]
+:HL["/quran-hayah-web/_next/static/chunks/3r8ws8vg1gg-t.css","style"]
 :HL["/quran-hayah-web/_next/static/media/02ff343cf0e49bc3-s.p.0kk9lz_i78m6u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/quran-hayah-web/_next/static/media/416cde16e64b272b-s.p.0a4x9o5ie_yks.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/quran-hayah-web/_next/static/media/7d82852a4917c0a5-s.p.0af27si8jwinc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 :HL["/quran-hayah-web/_next/static/media/cf22da8a4924c49b-s.p.3a0dfc10cqaqf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"domains","h":96,"c":"$Q2"}]]
-0:{"b":"nOYwYPb1gRE7L0hoXxrqd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"83IYHvYwvqu65Up9crCBZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
