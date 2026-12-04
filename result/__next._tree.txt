@@ -8,4 +8,4 @@
 :HL["/quran-hayah-web/_next/static/media/cf22da8a4924c49b-s.p.3a0dfc10cqaqf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"result","h":96,"c":"$Q2"}]]
-0:{"b":"XB8eA-sh4pWcGTLN_3_tM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"B6i3FLUuPdSR7O203JG7t","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
