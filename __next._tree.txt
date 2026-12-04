@@ -7,4 +7,4 @@
 :HL["/quran-hayah-web/_next/static/media/bff24dc14ce4541e-s.p.1mou8v493x-u7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/quran-hayah-web/_next/static/media/cf22da8a4924c49b-s.p.3a0dfc10cqaqf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"B6i3FLUuPdSR7O203JG7t","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"spG5rCLUo_MWkE7e4F_iA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
